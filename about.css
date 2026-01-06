@@ -1,0 +1,74 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto+Slab:wght@100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body,
+html {
+    font-family: "Roboto", sans-serif;
+}
+
+.aboutUsMain {
+    width: 100%;
+    min-height: 100vh;
+    background-color: #f8f9fa;
+    padding: 140px 20px 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.aboutContainDiv {
+    border-radius: 30px;
+    width: 90%;
+    max-width: 1000px;
+    background-color: white;
+    padding: 50px;
+    
+}
+
+.header h1 {
+    color: #667eea;
+    font-size: 36px;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.aboutContainDiv h2 {
+    color: #667eea;
+    margin-bottom: 20px;
+    font-size: 28px;
+}
+
+.aboutContainDiv h3 {
+    color: #667eea;
+    margin: 30px 0 15px 0;
+    font-size: 24px;
+}
+
+.aboutContainDiv p {
+    color: #555;
+    font-size: 17px;
+    margin-bottom: 20px;
+}
+
+.aboutContainDiv ul {
+    list-style: none;
+    padding: 0;
+}
+
+.aboutContainDiv ul li {
+    padding: 20px;
+    background: white;
+    margin-bottom: 15px;
+    border-radius: 12px;
+    border-left: 5px solid #667eea;
+    transition: all 0.3s ease;
+}
+
+.aboutContainDiv ul li:hover {
+    transform: translateX(10px);
+}

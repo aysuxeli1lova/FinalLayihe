@@ -1,0 +1,93 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto+Slab:wght@100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body,
+html {
+    font-family: "Roboto", sans-serif;
+}
+
+.homeMain {
+    width: 100%;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    padding-top: 140px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.homeContainDiv {
+    border-radius: 30px;
+    width: 90%;
+    max-width: 900px;
+    background-color: white;
+    padding: 50px;
+}
+
+.h2HomeMain {
+    color: #667eea;
+    font-size: 36px;
+    margin-bottom: 20px;
+    font-weight: 700;
+}
+
+.firstParagraphHomeMain {
+    color: #666;
+    font-size: 18px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.SecondParagraphHomeMain {
+    color: #333;
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 40px;
+}
+
+.homeDiv1AndDiv2 {
+    display: flex;
+    justify-content: space-around;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.homeDiv1,
+.homeDiv2 {
+    width: 280px;
+    height: 240px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border-radius: 20px;
+    padding: 30px 20px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    color: white;
+    text-align: center;
+}
+
+.homeDiv1:hover,
+.homeDiv2:hover {
+    transform: translateY(-10px);
+}
+
+.homeDiv1 h1,
+.homeDiv2 h1 {
+    font-size: 22px;
+    margin: 20px 0 15px;
+}
+
+.homeDiv1 p,
+.homeDiv2 p {
+    font-size: 15px;
+}
+
+.imgBrain,
+.tournamentImg {
+    width: 80px;
+    height: 80px;
+}

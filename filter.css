@@ -1,0 +1,55 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto+Slab:wght@100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body,
+html {
+    font-family: "Roboto", sans-serif;
+}
+
+.filterMain {
+    width: 100%;
+    min-height: 100vh;
+    background-color: #f8f9fa;
+    padding: 140px 20px 60px;
+    display: flex;
+    justify-content: center;
+}
+
+.filterContainDiv {
+    width: 100%;
+    max-width: 2050px;
+}
+
+.inputFootballClub {
+    width: 100%;
+    max-width: 600px;
+    height: 50px;
+    border-radius: 25px;
+    padding-left: 50px;
+    border: 2px solid #667eea;
+    font-size: 16px;
+    outline: none;
+    transition: all 0.3s ease;
+    display: block;
+    margin: 0 auto;
+}
+
+.inputFootballClub:focus {
+    border-color: #764ba2;
+
+}
+
+.information {
+    width: 90%;
+    max-width: 800px;
+    height: 400px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    margin: 50px auto;
+    border-radius: 20px;
+   
+}

@@ -1,0 +1,130 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto+Slab:wght@100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body,
+html {
+    font-family: "Roboto", sans-serif;
+}
+
+.gameHeader {
+    background-color: wheat;
+    backdrop-filter: blur(10px);
+    width: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+}
+
+.headDiv {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    height: 80px;
+    padding: 50px 40px;
+
+}
+
+.headers {
+    font-size: 30px;
+    cursor: pointer;
+    text-decoration: none;
+
+
+}
+
+.headers:hover {
+    transform: translateY(-2px);
+    transition: 0.3s;
+    color: blue;
+    text-decoration: underline;
+
+}
+
+.gameMain {
+    width: 100%;
+    min-height: 100vh;
+    background-color: blue;
+
+    padding-top: 140px;
+}
+
+.img {
+    border-radius: 50%;
+    width: 60px;
+    height: 60px;
+
+}
+
+.cardsDiv {
+    border-radius: 20px;
+    width: 700px;
+    height: 400px;
+    background-color: white;
+    margin-left: 400px;
+    text-align: center;
+
+}
+
+.div1 {
+    width: 250px;
+    height: 200px;
+    background-color: rgb(91, 116, 216);
+    border-radius: 20px;
+    padding-top: 15px;
+    cursor: pointer;
+
+
+}
+
+.div1:hover {
+    transform: translateY(-10px);
+    transition: 0.3s;
+}
+
+.div2 {
+    background-color: rgb(91, 116, 216);
+    width: 250px;
+    height: 200px;
+    margin-left: 80px;
+    border-radius: 20px;
+    cursor: pointer;
+
+
+}
+
+.div2:hover {
+    transform: translateY(-10px);
+    transition: 0.3s;
+}
+
+.div1AndDiv2 {
+    display: flex;
+
+    padding-left: 65px;
+    margin-top: 80px;
+}
+
+.h2Choose {
+    margin-top: 50px;
+}
+
+.imgBrain {
+    width: 100px;
+    height: 60px;
+}
+
+.tournamentImg {
+    width: 100px;
+    height: 60px;
+}
+
+.welcomeFootball {
+
+    color: rgb(127, 150, 240);
+}

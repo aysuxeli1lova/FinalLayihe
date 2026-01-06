@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="tournamentGame.css" />
+  </head>
+  <body>
+    <div class="tournamentGame">
+      <div id="startScreen">
+        <div class="header">
+          <h1>⚽ Football Tournament</h1>
+          <p>Select your team and win the tournament!</p>
+        </div>
+
+        <div class="teams-container" id="teamsContainer"></div>
+
+        <button class="btn btn-primary" id="startBtn" disabled>
+          Start Tournament
+        </button>
+      </div>
+
+      <div id="gameScreen" class="hidden">
+        <div class="header">
+          <h1> Game Started</h1>
+          <p id="roundInfo">Quarter Final</p>
+        </div>
+
+        <div class="match-section">
+          <h2>Current Match</h2>
+          <div class="vs-container">
+            <div class="team-display">
+              <div class="flag" id="team1Flag">🇦🇿</div>
+              <div class="name" id="team1Name">Team 1</div>
+            </div>
+            <div class="vs-text">VS</div>
+            <div class="team-display">
+              <div class="flag" id="team2Flag">🇹🇷</div>
+              <div class="name" id="team2Name">Team 2</div>
+            </div>
+          </div>
+
+          <div class="score-display" id="scoreDisplay">0 - 0</div>
+
+          <button class="btn btn-success" id="playMatchBtn">
+            Play Match
+          </button>
+        </div>
+
+        <div class="standings hidden" id="standingsSection">
+          <h3> Standings</h3>
+          <div id="standingsList"></div>
+        </div>
+      </div>
+
+      <div id="winnerScreen" class="hidden">
+        <div class="winner-announcement">
+          <h2> Tournament Winner!</h2>
+          <div class="trophy">🏆</div>
+          <h1 id="winnerName">-</h1>
+          <p id="winnerStats">-</p>
+        </div>
+
+        <button class="btn btn-danger" id="restartBtn">
+          Restart
+        </button>
+      </div>
+    </div>
+
+    <script src="tournamentGame.js"></script>
+  </body>
+</html>
