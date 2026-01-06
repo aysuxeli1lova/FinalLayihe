@@ -1,0 +1,276 @@
+ *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+ }
+ body {
+    overflow-x: hidden;
+}
+ 
+ @media (min-width: 360px) and (max-width: 767px) {
+
+     .headDiv {
+         padding: 15px 20px;
+         flex-direction: column;
+         height: auto;
+         gap: 15px;
+     }
+
+     .img {
+         width: 50px;
+         height: 50px;
+     }
+
+     .headers {
+         font-size: 14px;
+         padding: 8px 12px;
+     }
+
+     .homeMain {
+         padding-top: 180px;
+         padding-left: 15px;
+         padding-right: 15px;
+     }
+
+     .homeContainDiv {
+         padding: 30px 20px;
+         width: 95%;
+     }
+
+     .h2HomeMain {
+         font-size: 24px;
+     }
+
+     .firstParagraphHomeMain {
+         font-size: 14px;
+     }
+
+     .SecondParagraphHomeMain {
+         font-size: 16px;
+     }
+
+     .homeDiv1,
+     .homeDiv2 {
+         width: 100%;
+         height: 200px;
+     }
+
+     .homeDiv1AndDiv2 {
+         gap: 20px;
+     }
+
+     .aboutUsMain {
+         padding-top: 180px;
+     }
+
+     .aboutContainDiv {
+         padding: 30px 20px;
+         width: 95%;
+     }
+
+     .header h1 {
+         font-size: 28px;
+     }
+
+     .aboutContainDiv h2 {
+         font-size: 22px;
+     }
+
+     .aboutContainDiv h3 {
+         font-size: 20px;
+     }
+
+     .aboutContainDiv p {
+         font-size: 14px;
+     }
+
+     .aboutContainDiv ul li {
+         padding: 15px;
+     }
+
+     .gameMain {
+         padding-top: 180px;
+     }
+
+     .cardsDiv {
+         padding: 30px 20px;
+         width: 95%;
+         margin-left: 0px;
+     }
+
+     .welcomeFootball {
+         font-size: 24px;
+     }
+
+     .h2Choose {
+         font-size: 18px;
+     }
+
+     .div1,
+     .div2 {
+         width: 100%;
+         height: 200px;
+         
+     }
+
+     .div1AndDiv2 {
+         gap: 20px;
+         
+     }
+
+     .filterMain {
+         padding-top: 180px;
+     }
+
+     .inputFootballClub {
+         width: 95%;
+         height: 45px;
+         font-size: 14px;
+     }
+
+     .information {
+         width: 95%;
+         height: 300px;
+         margin-top: 30px;
+     }
+
+     .contact {
+         padding: 40px 15px;
+     }
+
+     .footerParagraph {
+         font-size: 14px;
+     }
+
+     .contactContainDiv>div>div>div {
+         padding: 20px;
+         flex-direction: column;
+         text-align: center;
+     }
+
+     .contactContainDiv>div>div:last-child {
+         padding: 30px 20px;
+     }
+
+     .contactContainDiv>div>div:last-child h3 {
+         font-size: 22px;
+     }
+ }
+
+ /* Tablet: 768px - 1023px */
+ @media (min-width: 768px) and (max-width: 1023px) {
+     .headDiv {
+         padding: 20px 30px;
+     }
+
+     .headers {
+         font-size: 16px;
+         padding: 8px 15px;
+     }
+
+     .homeContainDiv {
+         padding: 40px 30px;
+         width: 90%;
+     }
+
+     .h2HomeMain {
+         font-size: 30px;
+     }
+
+     .firstParagraphHomeMain {
+         font-size: 16px;
+     }
+
+     .SecondParagraphHomeMain {
+         font-size: 18px;
+     }
+
+     .homeDiv1,
+     .homeDiv2 {
+         width: 45%;
+         min-width: 220px;
+     }
+
+     .aboutContainDiv {
+         padding: 40px 30px;
+         width: 90%;
+     }
+
+     .header h1 {
+         font-size: 32px;
+     }
+
+     .aboutContainDiv h2 {
+         font-size: 24px;
+     }
+
+     .aboutContainDiv h3 {
+         font-size: 22px;
+     }
+
+     .aboutContainDiv p {
+         font-size: 15px;
+     }
+
+     .cardsDiv {
+         margin-left: 0;
+         width: 90%;
+     }
+
+     .welcomeFootball {
+         font-size: 30px;
+     }
+
+     .h2Choose {
+         font-size: 20px;
+     }
+
+     .div1,
+     .div2 {
+         width: 45%;
+         min-width: 220px;
+     }
+
+     .inputFootballClub {
+         width: 90%;
+     }
+
+     .information {
+         width: 90%;
+         margin: 0;
+     }
+
+     .contactContainDiv {
+         width: 90%;
+     }
+ }
+
+ /* Desktop: 1024px - 1439px */
+ @media (min-width: 1024px) and (max-width: 1439px) {
+     .headDiv {
+         padding: 20px 40px;
+     }
+
+     .homeContainDiv {
+         width: 85%;
+         max-width: 850px;
+     }
+
+     .aboutContainDiv {
+         width: 85%;
+         max-width: 950px;
+     }
+
+     .cardsDiv {
+         width: 85%;
+         max-width: 850px;
+     }
+
+     .filterContainDiv {
+         width: 85%;
+     }
+
+     .contactContainDiv {
+         width: 85%;
+     }
+ }
